@@ -19,7 +19,7 @@ export const Route = createFileRoute("/add-product")({
       },
     ],
   }),
-  component: AddProduct;
+  component: AddProduct,
 });
 
 type Draft = {
