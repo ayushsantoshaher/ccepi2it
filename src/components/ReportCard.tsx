@@ -88,7 +88,7 @@ function ImagePanel({ report }: { report: ProductReport }) {
       )}
       <span
         className={`absolute top-4 left-4 rounded-full border px-3 py-1 text-xs font-medium backdrop-blur-md ${
-          categoryTone[report.category] ?? categoryTone.Unknown
+          categoryTone[report.category] ?? categoryTone["Unknown"]
         }`}
       >
         {report.category}
