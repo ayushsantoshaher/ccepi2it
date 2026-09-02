@@ -14,7 +14,69 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      community_products: {
+        Row: {
+          active_chemicals: string[]
+          alternatives: Json
+          brand: string | null
+          category: string
+          contraindications: string[]
+          created_at: string
+          description: string | null
+          dosage_notes: string | null
+          hazard: string
+          id: string
+          image_url: string | null
+          name: string
+          precautions: string[]
+          purpose: string | null
+          safe_limit: string | null
+          slug: string
+          source: string
+          submitted_by: string | null
+        }
+        Insert: {
+          active_chemicals?: string[]
+          alternatives?: Json
+          brand?: string | null
+          category: string
+          contraindications?: string[]
+          created_at?: string
+          description?: string | null
+          dosage_notes?: string | null
+          hazard?: string
+          id?: string
+          image_url?: string | null
+          name: string
+          precautions?: string[]
+          purpose?: string | null
+          safe_limit?: string | null
+          slug: string
+          source?: string
+          submitted_by?: string | null
+        }
+        Update: {
+          active_chemicals?: string[]
+          alternatives?: Json
+          brand?: string | null
+          category?: string
+          contraindications?: string[]
+          created_at?: string
+          description?: string | null
+          dosage_notes?: string | null
+          hazard?: string
+          id?: string
+          image_url?: string | null
+          name?: string
+          precautions?: string[]
+          purpose?: string | null
+          safe_limit?: string | null
+          slug?: string
+          source?: string
+          submitted_by?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
