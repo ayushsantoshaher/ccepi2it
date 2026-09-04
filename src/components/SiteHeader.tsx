@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { Leaf, Siren, Menu, X } from "lucide-react";
+import { Siren, Menu, X } from "lucide-react";
 import { useState } from "react";
+import logoAsset from "@/assets/logo.png.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -19,9 +20,13 @@ export function SiteHeader() {
       <div className="glass border-x-0 border-t-0">
         <div className="mx-auto flex max-w-6xl items-center gap-4 px-5 py-3">
           <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary">
-              <Leaf className="size-4.5 text-primary-foreground" />
-            </span>
+            <img
+              src={logoAsset.url}
+              alt="Safe Chemical & Product Guide"
+              width={36}
+              height={36}
+              className="size-9 rounded-xl object-contain"
+            />
             <span className="hidden text-sm leading-tight font-semibold sm:block">
               Safe Chemical
               <span className="block text-xs font-normal text-muted-foreground">
